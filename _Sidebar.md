@@ -9,7 +9,7 @@
 - [**NCBI**](https://www.ncbi.nlm.nih.gov/)  
   National Center for Biotechnology Information – access to various databases like PubMed, BLAST, and GenBank.
 
-- [**DEG**](http://www.essentialgene.org/)  
+- [**DEG**](http://origin.tubic.org/deg/public/index.php)  
   Database of Essential Genes – for identifying essential genes across organisms.
 
 - [**Conda**](https://docs.conda.io/)  
@@ -36,5 +36,5 @@
 - [**Roary**](https://sanger-pathogens.github.io/Roary/)  
   Pan-genome pipeline for prokaryotic organisms.
 
-- [**CoreCruncher**](https://github.com/gingerlabrador/corecruncher)  
+- [**CoreCruncher**](https://github.com/lbobay/CoreCruncher)  
   Tool for calculating core and accessory genomes from pangenomes.
