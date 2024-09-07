@@ -6,3 +6,5 @@ Welcome to the fasttarget wiki!
 4. [Running the pipeline](https://github.com/mcpalumbo/fasttarget/wiki/4.-Running-the-pipeline)
 5. [Target-Pathogen](https://github.com/mcpalumbo/fasttarget/wiki/5.-Target-Pathogen)
 6. [Flowchart](https://github.com/mcpalumbo/fasttarget/wiki/6.-Flowchart)
+7. [Data for FastTarget](https://github.com/mcpalumbo/fasttarget/wiki/7.-Data-for-FastTarget)
+
